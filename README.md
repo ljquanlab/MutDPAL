@@ -37,7 +37,7 @@ Derived from pathogenic missense mutations in PathoClassDS, this multi-label dat
 ## Quick start
 1. Download 'features' and 'pred-features'  file and add it to the 'data':
 
-   url： https://drive.google.com/drive/folders/1lTz0hUA8VZ_1h12rx3653XD_QZvnwQpv?usp=sharing
+   url： https://zenodo.org/records/15720529
 * features/: original feature files used for PathoClassDS and DiseaseClassDS ;  
 * pred-features/: features used for 10-fold cross validation on the pred-muthtp dataset.
 
